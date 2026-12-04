@@ -38,7 +38,7 @@ Po pobraniu rozpakuj archiwum ZIP.
 
 [![Human lysozyme](https://cdn.rcsb.org/images/structures/2nwd_assembly-1.jpeg)](https://www.rcsb.org/structure/2NWD)
 
-Ludzki lizozym – struktura krystalograficzna o rozdzielczości 1,04 Å.
+Ludzki lizozym – struktura krystaliczna o rozdzielczości 1,04 Å.
 
 ---
 
